@@ -1111,6 +1111,13 @@ body.horror--witnessed .horror-grain {
   color: var(--marigold);
 }
 
+.footer__credit {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+}
+
 /* Bleed upward animation */
 .bleed-up {
   animation: bleedUp 8s ease-in-out infinite alternate;

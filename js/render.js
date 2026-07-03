@@ -264,5 +264,6 @@ export function renderPage() {
       <p>A folk horror remembrance · Mixed media: oil paint &amp; crayon</p>
       <p class="footer__hindi">यह तब से देख रहा है — और अब तुम भी देख चुके हो</p>
       <a href="#top" class="footer__back">Return to the corridor</a>
+      <p class="footer__credit">Made by Arpan</p>
     </footer>`;
 }
